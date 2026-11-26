@@ -1,0 +1,60 @@
+# go*go
+
+A growing family of focused Go libraries and tools for documents, diagrams
+and data formats. Each one does one job, does it predictably, and lets you
+check every claim we make about it.
+
+## ROADIE principles
+
+A roadie works behind the scenes, doing the heavy lifting so the show runs
+on time. That is the job of a library. Every go*go project follows six rules:
+
+- **Reproducible**: every claim we make about quality, compatibility, speed
+  or size links to a public test corpus, the exact commands and a written
+  methodology. You can re-run our measurements and check our results.
+- **Open**: all code is licensed under [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0).
+  Every released version stays under that license, irrevocably.
+- **AI-assisted**: most of the code is written with Claude Code, and a human
+  maintainer curates, reviews and tests every change. This lets us work from
+  the full specifications, make project-wide changes consistently and keep
+  test coverage high.
+- **Deterministic**: the same input and options always produce byte-identical
+  output within a given version, with no hidden timestamps, random IDs or
+  map-order surprises. Standards-driven work depends on this: archival
+  formats such as PDF/A (ISO 19005), electronic signatures that hash a
+  canonical form of the document (W3C XML-DSig, ETSI XAdES), and software
+  validation in regulated quality systems (e.g. ISO 13485) all need the same
+  input to give the same result, every time.
+- **Independent**: we rely on the Go standard library wherever practical,
+  and write parsers and renderers from the specifications instead of
+  wrapping other engines. Where a dependency earns its place (font shaping
+  in GoPdfGo, for example), it is a pure-Go module, pinned and listed. The
+  libraries need no cgo, no browser and no JavaScript runtime.
+- **Efficient**: speed, memory use, binary size and output size are measured,
+  compared with alternatives and tuned, never guessed.
+
+## Projects
+
+### Libraries
+
+| Project | What it does |
+|---|---|
+| [GoMdGo](https://github.com/polestorm/gomdgo) | Markdown (CommonMark + GFM) to HTML, written from the specifications |
+| [GoMermaidGo](https://github.com/polestorm/gomermaidgo) | Mermaid diagrams to SVG, PDF and PNG, without a browser |
+| [GoHighlightGo](https://github.com/polestorm/gohighlightgo) | Syntax highlighting for source code, linear time even on hostile input |
+| [GoPdfGo](https://github.com/polestorm/gopdfgo) | HTML + CSS + SVG to PDF with CSS Paged Media, PDF/A, PDF/UA and Factur-X |
+| [GoXsdGo](https://github.com/polestorm/goxsdgo) | XML Schema 1.0 (XSD) validation, streaming in bounded memory, with stable error codes |
+
+### Tools
+
+| Project | What it does |
+|---|---|
+| [GoPeekGo](https://github.com/polestorm/gopeekgo) | Quick Look preview of Markdown on macOS, built on GoMdGo, GoMermaidGo and GoHighlightGo |
+
+All go*go repositories share the [`gogo`](https://github.com/search?q=user%3Apolestorm+topic%3Agogo&type=repositories) topic.
+
+## Measurements
+
+Every comparison table in a go*go README links to its corpus, the measuring
+tool, the methodology and the raw results the numbers are derived from.
+Follow those links to reproduce any result.
