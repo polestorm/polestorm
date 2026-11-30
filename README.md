@@ -44,6 +44,7 @@ on time. That is the job of a library. Every go*go project follows six rules:
 | [GoHighlightGo](https://github.com/polestorm/gohighlightgo) | Syntax highlighting for source code, linear time even on hostile input |
 | [GoPdfGo](https://github.com/polestorm/gopdfgo) | HTML + CSS + SVG to PDF with CSS Paged Media, PDF/A, PDF/UA and Factur-X |
 | [GoXsdGo](https://github.com/polestorm/goxsdgo) | XML Schema 1.0 (XSD) validation, streaming in bounded memory, with stable error codes |
+| [GoMathGo](https://github.com/polestorm/gomathgo) | LaTeX math to MathML Core, safe by construction, with errors instead of silently dropped formulas |
 
 ### Tools
 
