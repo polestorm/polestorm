@@ -25,11 +25,13 @@ on time. That is the job of a library. Every go*go project follows six rules:
   canonical form of the document (W3C XML-DSig, ETSI XAdES), and software
   validation in regulated quality systems (e.g. ISO 13485) all need the same
   input to give the same result, every time.
-- <kbd><b>I</b>ndependent</kbd>: we rely on the Go standard library wherever
-  practical, and write parsers and renderers from the specifications instead of
-  wrapping other engines. Where a dependency earns its place (font shaping in
-  GoPdfGo, for example), it is a pure-Go module, pinned and listed. The
-  libraries need no cgo, no browser and no JavaScript runtime.
+- <kbd><b>I</b>ndependent</kbd>: of anything we cannot know, test, trust or
+  validate. We write parsers, readers and renderers from the specifications
+  instead of wrapping other engines, and we use the Go standard library where
+  its result is fully determined by a specification and checked by our own
+  tests. Where a dependency earns its place (font shaping in GoPdfGo, for
+  example), it is a pure-Go module, pinned and listed. The libraries need no
+  cgo, no browser and no JavaScript runtime.
 - <kbd><b>E</b>fficient</kbd>: speed, memory use, binary size and output size are
   measured, compared with alternatives and tuned, never guessed.
 
@@ -46,6 +48,8 @@ on time. That is the job of a library. Every go*go project follows six rules:
 | [GoXsdGo](https://github.com/polestorm/goxsdgo) | XML Schema 1.0 (XSD) validation, streaming in bounded memory, with stable error codes |
 | [GoMathGo](https://github.com/polestorm/gomathgo) | LaTeX math to MathML Core, safe by construction, with errors instead of silently dropped formulas |
 | [GoBarcodeGo](https://github.com/polestorm/gobarcodego) | QR Code, Data Matrix, PDF417 and linear barcodes to SVG and PNG, with GS1 syntax checks |
+| [GoDocxGo](https://github.com/polestorm/godocxgo) | Word documents (DOCX) to a document model and canonical Markdown, with a report of everything not carried over |
+| [GoXPathGo](https://github.com/polestorm/goxpathgo) | XPath 1.0: data model, parser and evaluator, with the XSLT 1.0 patterns, written from the W3C recommendations |
 
 ### Tools
 
