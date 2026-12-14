@@ -45,6 +45,7 @@ on time. That is the job of a library. Every go*go project follows six rules:
 | [GoMermaidGo](https://github.com/polestorm/gomermaidgo) | Mermaid diagrams to SVG, PDF and PNG, without a browser |
 | [GoHighlightGo](https://github.com/polestorm/gohighlightgo) | Syntax highlighting for source code, linear time even on hostile input |
 | [GoPdfGo](https://github.com/polestorm/gopdfgo) | HTML + CSS + SVG to PDF with CSS Paged Media, PDF/A, PDF/UA and Factur-X |
+| [GoXmlGo](https://github.com/polestorm/goxmlgo) | XML 1.0 with namespaces: streaming reader, streaming writer and a mutable tree on one token type, written from the W3C recommendations |
 | [GoXsdGo](https://github.com/polestorm/goxsdgo) | XML Schema 1.0 (XSD) validation, streaming in bounded memory, with stable error codes |
 | [GoMathGo](https://github.com/polestorm/gomathgo) | LaTeX math to MathML Core, safe by construction, with errors instead of silently dropped formulas |
 | [GoBarcodeGo](https://github.com/polestorm/gobarcodego) | QR Code, Data Matrix, PDF417 and linear barcodes to SVG and PNG, with GS1 syntax checks |
