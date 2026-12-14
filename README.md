@@ -50,6 +50,7 @@ on time. That is the job of a library. Every go*go project follows six rules:
 | [GoBarcodeGo](https://github.com/polestorm/gobarcodego) | QR Code, Data Matrix, PDF417 and linear barcodes to SVG and PNG, with GS1 syntax checks |
 | [GoDocxGo](https://github.com/polestorm/godocxgo) | Word documents (DOCX) to a document model and canonical Markdown, with a report of everything not carried over |
 | [GoXPathGo](https://github.com/polestorm/goxpathgo) | XPath 1.0: data model, parser and evaluator, with the XSLT 1.0 patterns, written from the W3C recommendations |
+| [GoXsltGo](https://github.com/polestorm/goxsltgo) | XSLT 1.0 in pure Go, checked against xsltproc on the official Polish CRD stylesheets and on the W3C test suite |
 | [GoSignGo](https://github.com/polestorm/gosigngo) | Electronic signatures of records (21 CFR Part 11, EU GMP Annex 11): sealed, chained and verifiable offline without the application |
 | [GoAuthGo](https://github.com/polestorm/goauthgo) | Authentication for server-rendered web applications: Argon2id passwords, sessions, CSRF, throttling, TOTP, password reset and re-authentication, written from NIST SP 800-63B and the OWASP ASVS |
 
