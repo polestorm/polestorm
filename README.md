@@ -27,11 +27,15 @@ on time. That is the job of a library. Every go*go project follows six rules:
   input to give the same result, every time.
 - <kbd><b>I</b>ndependent</kbd>: of anything we cannot know, test, trust or
   validate. We write parsers, readers and renderers from the specifications
-  instead of wrapping other engines, and we use the Go standard library where
-  its result is fully determined by a specification and checked by our own
-  tests. Where a dependency earns its place (font shaping in GoPdfGo, for
-  example), it is a pure-Go module, pinned and listed. The libraries need no
-  cgo, no browser and no JavaScript runtime.
+  instead of wrapping other engines. A go*go library may build on other go*go
+  libraries: they follow the same six rules, so the family stays DRY without
+  handing control to anyone else. Each such dependency is a released, tagged
+  version with its own tests, test log and provenance. Outside the family we
+  use the Go standard library where its result is fully determined by a
+  specification and checked by our own tests. Any other dependency has to earn
+  its place (font shaping in GoPdfGo, for example), and it is a pure-Go module,
+  pinned and listed. The libraries need no cgo, no browser and no JavaScript
+  runtime.
 - <kbd><b>E</b>fficient</kbd>: speed, memory use, binary size and output size are
   measured, compared with alternatives and tuned, never guessed.
 
