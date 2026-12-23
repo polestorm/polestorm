@@ -55,6 +55,7 @@ on time. That is the job of a library. Every go*go project follows six rules:
 | [GoBarcodeGo](https://github.com/polestorm/gobarcodego) | QR Code, Data Matrix, PDF417 and linear barcodes to SVG and PNG, with GS1 syntax checks |
 | [GoDocxGo](https://github.com/polestorm/godocxgo) | Word documents (DOCX) to a document model and canonical Markdown, with a report of everything not carried over |
 | [GoXPathGo](https://github.com/polestorm/goxpathgo) | XPath 1.0: data model, parser and evaluator, with the XSLT 1.0 patterns, written from the W3C recommendations |
+| [GoXPath3Go](https://github.com/polestorm/goxpath3go) | XPath 3.1: parser and evaluator on the tree of GoXmlGo, written from the W3C recommendations and checked on the W3C test suite, with the error codes of the recommendation |
 | [GoXsltGo](https://github.com/polestorm/goxsltgo) | XSLT 1.0 in pure Go, checked against xsltproc on the official Polish CRD stylesheets and on the W3C test suite |
 | [GoZipGo](https://github.com/polestorm/gozipgo) | ZIP reader and writer for untrusted input, written from the format specification: an archive is accepted only when all of its structures agree, and the writer gives the same bytes every time |
 | [GoRegexGo](https://github.com/polestorm/goregexgo) | Regular expressions of XPath 3.1 and XML Schema, written from the W3C recommendations: linear time without back-references, a step budget with them, no use of `regexp` |
