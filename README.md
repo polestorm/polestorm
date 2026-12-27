@@ -25,17 +25,22 @@ on time. That is the job of a library. Every go*go project follows six rules:
   canonical form of the document (W3C XML-DSig, ETSI XAdES), and software
   validation in regulated quality systems (e.g. ISO 13485) all need the same
   input to give the same result, every time.
-- <kbd><b>I</b>ndependent</kbd>: of anything we cannot know, test, trust or
-  validate. We write parsers, readers and renderers from the specifications
-  instead of wrapping other engines. A go*go library may build on other go*go
-  libraries: they follow the same six rules, so the family stays DRY without
-  handing control to anyone else. Each such dependency is a released, tagged
-  version with its own tests, test log and provenance. Outside the family we
-  use the Go standard library where its result is fully determined by a
-  specification and checked by our own tests. Any other dependency has to earn
-  its place (font shaping in GoPdfGo, for example), and it is a pure-Go module,
-  pinned and listed. The libraries need no cgo, no browser and no JavaScript
-  runtime.
+- <kbd><b>I</b>ndependent</kbd>: we build on our own work. A go*go library may
+  depend on other go*go libraries, which follow the same six rules, so the
+  family stays DRY without handing control to anyone else; each such dependency
+  is a released, tagged version with its own tests, test log and provenance. We
+  avoid third-party code wherever we can, and every exception (font shaping in
+  GoPdfGo, for example) is a pure-Go module, pinned, listed and justified. The
+  Go standard library is used where its result is fully determined by a
+  specification and checked by our own tests. The libraries need no cgo, no
+  browser and no JavaScript runtime.
+  We write from the specifications and do not consult the source code of other
+  implementations; we only run them as black boxes, to compare results. This
+  keeps the origin of our code clear. It also has a price: we may miss a
+  solution others have already found, so we measure ourselves against them and
+  say where we are weaker.
+  One library is an exception: GoPdfGo started from a fork of webrender and
+  go-weasyprint, and its provenance file records the source and our changes.
 - <kbd><b>E</b>fficient</kbd>: speed, memory use, binary size and output size are
   measured, compared with alternatives and tuned, never guessed.
 
