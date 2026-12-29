@@ -67,6 +67,7 @@ on time. That is the job of a library. Every go*go project follows six rules:
 | [GoSignGo](https://github.com/polestorm/gosigngo) | Electronic signatures of records (21 CFR Part 11, EU GMP Annex 11): sealed, chained and verifiable offline without the application |
 | [GoAuthGo](https://github.com/polestorm/goauthgo) | Authentication for server-rendered web applications: Argon2id passwords, sessions, CSRF, throttling, TOTP, password reset and re-authentication, written from NIST SP 800-63B and the OWASP ASVS |
 | [GoSqlDiffGo](https://github.com/polestorm/gosqldiffgo) | Schema comparison for SQLite, MySQL and PostgreSQL: a list of changes with a class each (safe, data, destructive), an `ALTER` script and an XML report, checked on the engines themselves |
+| [GoDecimalGo](https://github.com/polestorm/godecimalgo) | Exact decimal numbers for amounts, quantities and rates: any length, a scale kept as written, rounding only where the caller asks, and no allocation for numbers that fit an `int64` |
 
 ### Tools
 
