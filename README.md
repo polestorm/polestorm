@@ -69,6 +69,7 @@ on time. That is the job of a library. Every go*go project follows six rules:
 | [GoSqlDiffGo](https://github.com/polestorm/gosqldiffgo) | Schema comparison for SQLite, MySQL and PostgreSQL: a list of changes with a class each (safe, data, destructive), an `ALTER` script and an XML report, checked on the engines themselves |
 | [GoDecimalGo](https://github.com/polestorm/godecimalgo) | Exact decimal numbers for amounts, quantities and rates: any length, a scale kept as written, rounding only where the caller asks, and no allocation for numbers that fit an `int64` |
 | [GoSFormGo](https://github.com/polestorm/gosformgo) | User interfaces of Go programs designed like Delphi forms: controls and their order in an XML file of their own, without look or logic, drawn as HTML or text and bound to the program by name |
+| [GoFontsGo](https://github.com/polestorm/gofontsgo) | Free OFL fonts embedded in Go programs, each with its licence, a source pinned to a commit and a tested list of the characters it covers, ready for `@font-face` and for PDF |
 
 ### Tools
 
